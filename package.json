@@ -1,0 +1,23 @@
+{
+  "name": "tension-headache",
+  "displayName": "Tension Headache",
+  "description": "A theme so dark it'll give you one",
+  "repository": "https://github.com/scheiblingco/tension-headache-vscode-theme",
+  "version": "0.0.1",
+  "publisher": "scheiblingco",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tension Headache",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Tension Headache-color-theme.json"
+      }
+    ]
+  }
+}
